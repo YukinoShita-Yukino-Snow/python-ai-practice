@@ -1,0 +1,18 @@
+[
+  {"question":"一口咬掉牛尾巴","answer":"告","hints":["试着把谜面拆成“牛”和“口”。","去掉“牛”下面伸出的竖，再添一个“口”。"],"explanation":"“牛”去掉下面的尾巴，再在下方加“口”，组成“告”。","difficulty":"normal"},
+  {"question":"一箭穿心","answer":"必","hints":["这是一个与“心”的字形有关的谜。","一撇像箭一样，穿过“心”字。"],"explanation":"一撇穿过“心”，便组成了“必”。","difficulty":"normal"},
+  {"question":"半部春秋","answer":"秦","hints":["从“春”和“秋”中各取一部分。","取“春”的上半部和“秋”的左半部。"],"explanation":"“春”的上半部与“秋”左边的“禾”组合，成为“秦”。","difficulty":"hard"},
+  {"question":"七十二小时","answer":"晶","hints":["先把小时换算成天。","七十二小时是三天，也就是三个“日”。"],"explanation":"一天二十四小时，七十二小时是三日。三个“日”组成“晶”。","difficulty":"normal"},
+  {"question":"一人一张口，下面长只手","answer":"拿","hints":["把人、一、口和手组合起来。","上半部分是“合”，下半部分是“手”。"],"explanation":"“人”“一”“口”组成“合”，下面加“手”，就是“拿”。","difficulty":"normal"},
+  {"question":"日月一起来","answer":"明","hints":["太阳和月亮各用一个字表示。","把“日”和“月”左右组合。"],"explanation":"“日”与“月”左右相合，便是“明”。","difficulty":"easy"},
+  {"question":"山上还有山","answer":"出","hints":["从“山”字的外形想一想。","两个“山”上下相叠，竖画相连。"],"explanation":"两个“山”上下相叠，组成“出”的字形。","difficulty":"easy"},
+  {"question":"小小土粒随风扬","answer":"尘","hints":["这是一个表示细小土粒的字。","“小”在上，“土”在下。"],"explanation":"“小”和“土”上下组合，成为“尘”。","difficulty":"easy"},
+  {"question":"不正","answer":"歪","hints":["将谜面的两个字上下摆放。","“不”在上面，“正”在下面。"],"explanation":"“不”与“正”上下组合成为“歪”，意思也是不端正。","difficulty":"easy"},
+  {"question":"一木口中栽","answer":"困","hints":["一个字被围在框里面。","“木”在一个大方框内。"],"explanation":"“木”被“囗”围住，组成“困”。","difficulty":"easy"},
+  {"question":"人靠在树旁","answer":"休","hints":["想想人和树分别对应什么偏旁。","单人旁的右侧是“木”。"],"explanation":"“亻”与“木”组合成为“休”，人靠着树休息。","difficulty":"easy"},
+  {"question":"十张口，一颗心","answer":"思","hints":["先将“十”和“口”组合。","上半部是“田”，下面是“心”。"],"explanation":"“十”放在“口”中构成“田”，下面加“心”成为“思”。","difficulty":"normal"},
+  {"question":"一字十三点，难在如何点","answer":"汁","hints":["“十三点”可以拆成“十”和“三点”。","“三点”指三点水。"],"explanation":"三点水“氵”加“十”，组成“汁”。","difficulty":"hard"},
+  {"question":"一边是红，一边是绿，一边喜风，一边喜雨","answer":"秋","hints":["两边分别与植物和燃烧有关。","左边是“禾”，右边是“火”。"],"explanation":"禾苗是绿的、喜雨，火是红的、借风势；“禾”与“火”组成“秋”。","difficulty":"hard"},
+  {"question":"两人背向而立","answer":"北","hints":["想象两个人背向而立的外形。","这个字也是一个方向。"],"explanation":"“北”的古文字形像两人背向而立，也是方向名称。","difficulty":"hard"},
+  {"question":"有水能养鱼，有土能种菜，有人不是你，有马跑得快","answer":"也","hints":["给同一个字加上不同偏旁。","加水成池，加土成地，加人成他。"],"explanation":"“也”加氵为池，加土为地，加亻为他，加马为驰。","difficulty":"hard"}
+]

@@ -1,0 +1,3 @@
+Success number: 2
+Total steps: 34
+Average steps: 11.333333333333334

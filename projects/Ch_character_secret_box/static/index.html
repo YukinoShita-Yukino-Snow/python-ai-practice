@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="zh-CN" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="dark light">
+  <meta name="description" content="汉字谜盒，与 AI 一起探索汉字里的奇思妙想。">
+  <title>汉字谜盒 · AI 猜字游戏</title>
+  <link rel="stylesheet" href="/static/styles.css">
+  <script src="/static/config.js" defer></script>
+  <script src="/static/app.js" defer></script>
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="history-panel" aria-label="游戏控制台">
+      <header class="panel-heading"><h1><span aria-hidden="true">🪄</span> 汉字谜盒控制台</h1><button class="icon-button panel-close" aria-label="关闭游戏记录" data-close-panel>×</button></header>
+      <div class="sidebar-content">
+        <label class="difficulty-label" for="difficulty">挑战难度</label>
+        <select id="difficulty"><option value="easy">初识 · 简单</option><option value="normal" selected>会意 · 标准</option><option value="hard">探微 · 挑战</option></select>
+        <button class="new-game" id="new-game"><span aria-hidden="true">✏️</span> 新建游戏</button>
+        <h2 class="section-label">游戏记录</h2>
+        <nav id="session-list" aria-label="历史会话"></nav>
+      </div>
+      <p class="sidebar-note">一字一世界，一谜一惊喜</p>
+    </aside>
+
+    <main class="game-panel">
+      <header class="game-heading">
+        <button class="icon-button mobile-menu" id="open-history" aria-label="打开游戏记录" aria-controls="history-panel" aria-expanded="false">☰</button>
+        <div class="game-title"><h2><span aria-hidden="true">🪄</span> 汉字谜盒</h2><p>会话名称：<span id="session-name">未开始</span></p></div>
+        <span class="mode-label" id="mode-label">连接中</span>
+        <button class="theme-button" id="theme-toggle" aria-label="切换到浅色主题" title="切换主题">🎨</button>
+        <button class="icon-button mobile-info" id="open-info" aria-label="查看游戏简介" aria-controls="info-panel" aria-expanded="false">ⓘ</button>
+      </header>
+      <div class="messages" id="messages" role="log" aria-label="游戏对话" aria-live="polite" aria-relevant="additions"></div>
+      <div class="composer-area">
+        <div class="game-tools"><div class="quick-actions"><button type="button" data-message="提示">💡 提示</button><button type="button" data-message="查看答案">揭晓答案</button><button type="button" data-message="下一题">下一题 →</button></div><span id="game-stats" aria-live="polite"></span></div>
+        <p class="service-notice" id="service-notice" role="status" hidden></p>
+        <div class="error-banner" id="error-banner" role="alert" hidden><span id="error-text"></span><button id="retry-send" type="button">重试</button><button class="dismiss-error" id="dismiss-error" aria-label="关闭错误提示">×</button></div>
+        <form id="message-form" class="composer">
+          <label for="message-input" class="sr-only">输入答案或请求新题目</label>
+          <textarea id="message-input" rows="1" maxlength="1000" placeholder="猜谜底、聊思路，也可以出一道字谜考我～" autocomplete="off"></textarea>
+          <button class="send-button" id="send-button" type="submit" aria-label="发送消息" disabled><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m4 3 17 9-17 9 3-9-3-9Zm3 9h14"/></svg></button>
+        </form>
+        <p class="composer-note"><span id="composer-status">点击「新建游戏」，开启你的汉字挑战</span><span class="keyboard-note">Enter 发送 · Shift + Enter 换行</span></p>
+      </div>
+    </main>
+
+    <aside class="info-panel" id="info-panel" aria-label="游戏简介">
+      <header class="panel-heading"><h2><span aria-hidden="true">🪄</span> 游戏简介</h2><button class="icon-button panel-close" aria-label="关闭游戏简介" data-close-panel>×</button></header>
+      <div class="info-content">
+        <p class="introduction"><strong>汉字谜盒</strong> 是一款基于人工智能的字谜互动游戏，专为汉字爱好者设计。在这里，你将与 AI 机器人进行有趣的猜字挑战！</p>
+        <section><h3><span aria-hidden="true">🎮</span> 核心玩法</h3><p>AI 会随机出一道经典字谜（如“一口咬掉牛尾巴”），你需要根据谜面提示猜出对应的汉字。AI 会根据你的回答给出相应的提示，并给出最终的答案。</p></section>
+        <section><h3><span aria-hidden="true">✨</span> 特色功能</h3><ul class="features"><li><strong>AI 出题：</strong>DeepSeek 生成汉字谜题，经典题库随时接力</li><li><strong>贴心提示：</strong>猜错时逐步提供线索，不会直接透露答案</li><li><strong>难度挑战：</strong>三档难度自由选择，答对即可获得夸奖</li><li><strong>会话记忆：</strong>游戏记录自动保存在服务端，当前浏览器可随时回顾</li></ul></section>
+        <section><h3><span aria-hidden="true">🎯</span> 适合人群</h3><ul><li>汉字文化爱好者</li><li>语文学习辅助工具</li><li>课堂教学演示素材</li><li>休闲娱乐解谜玩家</li></ul></section>
+      </div>
+      <footer class="info-footer">快来挑战你的汉字智慧，在轻松互动中感受汉字的无穷魅力！</footer>
+    </aside>
+  </div>
+  <button class="panel-backdrop" id="panel-backdrop" aria-label="关闭侧边栏" hidden></button>
+  <dialog id="delete-dialog" aria-labelledby="delete-title"><form method="dialog"><div class="dialog-icon" aria-hidden="true">🗂️</div><h2 id="delete-title">删除这段游戏记录？</h2><p>这段对话及答题统计将从服务端删除，删除后无法恢复。</p><div class="dialog-actions"><button value="cancel" class="secondary-button" autofocus>取消</button><button value="delete" class="danger-button">删除记录</button></div></form></dialog>
+  <div class="toast" id="toast" role="status" hidden></div>
+</body>
+</html>
